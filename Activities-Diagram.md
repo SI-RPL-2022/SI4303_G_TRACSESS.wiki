@@ -22,3 +22,13 @@
 
 ![Mengelola Data Petugas](https://user-images.githubusercontent.com/92259942/159869121-8ac7d2cc-c5a6-47b0-b818-4b780d1360c2.png)
 
+
+
+8. Register Akun
+
+
+9. Memesan Tiket Kereta
+![Activity Diagram Memesan Tiket Kereta ](https://user-images.githubusercontent.com/92143585/159925553-5b17f5e6-270a-43f5-80ab-71704ec70d68.png)
+
+
+
