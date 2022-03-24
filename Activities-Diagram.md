@@ -25,7 +25,7 @@
 
 
 8. Register Akun
-
+![Activity Diagram Registrasi](https://user-images.githubusercontent.com/92143585/159932798-e248455b-6302-41b5-bde0-ca2a04acea56.png)
 
 9. Memesan Tiket Kereta
 ![Activity Diagram Memesan Tiket Kereta ](https://user-images.githubusercontent.com/92143585/159925553-5b17f5e6-270a-43f5-80ab-71704ec70d68.png)
